@@ -1,0 +1,10 @@
+{
+  "name": "knowledge-map-app-web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "esbuild": "0.25.10",
+    "marked": "15.0.12",
+    "shiki": "3.2.1"
+  }
+}
